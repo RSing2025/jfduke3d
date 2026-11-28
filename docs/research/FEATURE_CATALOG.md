@@ -21,3 +21,5 @@ Single-player research baseline for STATION ZERO. Source inspected: README, play
 [Art requirements](ART_REQUIREMENTS.md) | [Technical map](TECHNICAL_MAP.md) | [Story map](USER_STORY_MAP.md)
 
 Upstream setup and license: https://www.jonof.id.au/jfduke3d/readme.html . Original game data required separately. Game code GPL v2 or later; Build engine separate license. Reuse design principles, not proprietary artwork or unreviewed code.
+
+[Engineering research catalog T01–T12](ENGINEERING_CATALOG.md)
