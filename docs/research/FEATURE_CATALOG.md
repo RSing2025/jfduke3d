@@ -1,6 +1,11 @@
-# Duke Nukem 3D feature catalog v0.1
+# Duke Nukem 3D feature catalog v0.3
 
-Single-player research baseline for STATION ZERO. Source inspected: README, player.c, actors.c, sector.c, menues.c, premap.c. game.c full fetch failed. No game executed or original data inspected. Source anchors identify implementation areas, not verified behavioral contracts. Proposed tests are unexecuted.
+Single-player research baseline for STATION ZERO. Source inspected: README, player.c, actors.c, sector.c, menues.c, premap.c. Selected game.c startup and progression ranges subsequently inspected; full-file audit pending. No game executed or original data inspected. Source anchors identify implementation areas, not verified behavioral contracts. Proposed tests are unexecuted.
+
+## Latest research
+
+- [Single-player synthesis v0.3](SINGLE_PLAYER_RESEARCH_v0_3.md) — all eight activities, source evidence, proposed requirements and gaps.
+- [Combat research v0.2](features/03_COMBAT_WEAPONS_v0_2.md) — weapon event timing, recoil, ammo and damage.
 
 [Miro story map](https://miro.com/app/board/uXjVEIkMXk0=/)
 
